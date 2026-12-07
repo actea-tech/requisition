@@ -83,7 +83,7 @@ export const STATUS_LABELS: Record<RequisitionStatus, string> = {
   cancelled: "Cancelled",
 };
 
-export const STATUS_BADGE_VARIANT: Record<RequisitionStatus, "default" | "secondary" | "destructive" | "success" | "warning"> = {
+export const STATUS_BADGE_VARIANT: Record<RequisitionStatus, "default" | "secondary" | "destructive" | "success" | "warning" | "info"> = {
   draft: "secondary",
   dept_review: "warning",
   procurement_dept_review: "warning",
@@ -91,7 +91,8 @@ export const STATUS_BADGE_VARIANT: Record<RequisitionStatus, "default" | "second
   awaiting_invoice: "warning",
   finance_review: "warning",
   director_review: "warning",
-  approved_for_payment: "warning",
+  // Payment Processing is blue, to stand apart from the review stages (amber).
+  approved_for_payment: "info",
   paid_posted: "warning",
   accounting_review: "warning",
   posted_and_closed: "success",
